@@ -11,4 +11,4 @@ function MainArea(){
         </div>
     )
 }
-export default MainArea;
+export default MainArea
